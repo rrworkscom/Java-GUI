@@ -1,3 +1,5 @@
+package Backend;
+
 public class MemberGym {
 
     private String name;
@@ -14,7 +16,7 @@ public class MemberGym {
         return name;
     }
 
-    public int getUsia() {
+    public int getAge() {
         return age;
     }
 

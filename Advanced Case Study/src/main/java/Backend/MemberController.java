@@ -1,3 +1,4 @@
+package Backend;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -13,7 +14,7 @@ public class MemberController {
                 return false;
             }
 
-            String sql = "INSERT INTO member_gym (name, age, package) VALUES (?, ?, ?)";
+            String sql = "INSERT INTO member_gym (name, age, packages) VALUES (?, ?, ?)";
 
             PreparedStatement stmt = conn.prepareStatement(sql);
 
